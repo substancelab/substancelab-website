@@ -1,12 +1,10 @@
 {
   "devDependencies": {
-    "sass": "^1.108.2",
-    "vite": "^8.4.1",
-    "vite-plugin-ruby": "^5.2.6"
+    "sass": "^1.108.0"
   },
   "dependencies": {
     "chart.js": "^2.9.4",
-    "jquery": "^4.1.0",
+    "jquery": "^4.0.0",
     "waypoints": "^4.0.1"
   }
 }

@@ -5,8 +5,6 @@ source "https://rubygems.org"
 gem "bridgetown", "~> 2.2"
 gem "falcon"
 
-gem "vite_ruby"
-
 gem "kramdown"
 gem "kramdown-parser-gfm"
 gem "ostruct"

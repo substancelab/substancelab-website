@@ -11,16 +11,16 @@ module ArticleSchemaHelpers
     schema = {
       "@context" => "https://schema.org",
       "@type" => "BlogPosting",
-      "headline" => article.data.title.to_s,
-      "description" => schema_value(article.data.description),
-      "inLanguage" => schema_value(article.data.locale),
-      "url" => url,
-      "mainEntityOfPage" => {"@type" => "WebPage", "@id" => url},
-      "datePublished" => article.date.iso8601,
-      "dateModified" => article_date_modified(article).iso8601,
       "author" => article_schema_author(article),
+      "dateModified" => article_date_modified(article).iso8601,
+      "datePublished" => article.date.iso8601,
+      "description" => schema_value(article.data.description),
+      "headline" => article.data.title.to_s,
+      "image" => article_image(article),
+      "inLanguage" => schema_value(article.data.locale),
+      "mainEntityOfPage" => {"@id" => url, "@type" => "WebPage"},
       "publisher" => article_schema_publisher,
-      "image" => article_image(article)
+      "url" => url
     }.compact
 
     json = JSON.generate(schema).gsub("</", "<\\/")
@@ -59,12 +59,12 @@ module ArticleSchemaHelpers
   def article_schema_publisher
     {
       "@type" => "Organization",
-      "name" => "Substance Lab",
-      "url" => absolute_url("/"),
       "logo" => {
         "@type" => "ImageObject",
         "url" => absolute_url("/images/apple-touch-icon-152x152-precomposed.png")
-      }
+      },
+      "name" => "Substance Lab",
+      "url" => absolute_url("/")
     }
   end
 end

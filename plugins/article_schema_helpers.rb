@@ -23,7 +23,7 @@ module ArticleSchemaHelpers
       "url" => url
     }.compact
 
-    json = JSON.generate(schema).gsub("</", "<\\/")
+    json = ERB::Util.json_escape(JSON.generate(schema))
     %(<script type="application/ld+json">#{json}</script>).html_safe
   end
 

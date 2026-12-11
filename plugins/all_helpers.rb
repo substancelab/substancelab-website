@@ -14,6 +14,7 @@ require_relative "navigation_helpers"
 require_relative "layout_helpers"
 require_relative "masthead_helpers"
 require_relative "article_helpers"
+require_relative "article_schema_helpers"
 require_relative "client_helpers"
 require_relative "project_helpers"
 
@@ -27,6 +28,7 @@ module AllHelpers
     ::LayoutHelpers,
     ::MastheadHelpers,
     ::ArticleHelpers,
+    ::ArticleSchemaHelpers,
     ::ClientHelpers,
     ::ProjectHelpers,
   ].freeze

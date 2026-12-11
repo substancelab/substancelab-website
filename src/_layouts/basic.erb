@@ -16,6 +16,9 @@
     <% if slotted?(:stylesheets) %>
       <%= slotted :stylesheets %>
     <% end %>
+    <% if slotted?(:structured_data) %>
+      <%= slotted :structured_data %>
+    <% end %>
     <% if slotted?(:page_specific_style) %>
       <%= slotted :page_specific_style %>
     <% end %>

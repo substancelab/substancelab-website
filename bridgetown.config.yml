@@ -17,6 +17,9 @@ defaults:
       layout: articles
       # All articles are written in Danish
       locale: da
+      author:
+        name: Jakob Skjerning
+        url: https://mentalized.net
 
 plugins_dir: plugins
 source: src

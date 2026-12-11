@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "json"
+require "time"
 
 # Generates schema.org BlogPosting structured data (JSON-LD) for articles, so
 # search engines and AI tools can read headline, authorship and dates.

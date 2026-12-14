@@ -1,5 +1,9 @@
 <% masthead_image_for_article(current_article) %>
 
+<% slot :structured_data do %>
+  <%= article_schema(current_article) %>
+<% end %>
+
 <% slot :masthead do %>
   <h1 class="blog-article-headline"><%= current_article.data.title %></h1>
   <% if (credits = article_photo_data(current_article, "credits")) %>

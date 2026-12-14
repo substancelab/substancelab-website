@@ -24,7 +24,7 @@ module ArticleSchemaHelpers
     }.compact
 
     json = ERB::Util.json_escape(JSON.generate(schema))
-    %(<script type="application/ld+json">#{json}</script>).html_safe
+    content_tag(:script, json, :type => "application/ld+json")
   end
 
   private
